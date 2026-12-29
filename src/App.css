@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: #5b3cc4;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.main-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #22223b;
+  color: white;
+  padding: 25px;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+.sidebar li {
+  padding: 15px 0;
+  cursor: pointer;
+}
+
+.dashboard {
+  flex: 1;
+  padding: 30px;
+  background-color: #f4f5fa;
+  min-height: 100vh;
+}
+.cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  flex: 1;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.card h1 {
+  color: #5b3cc4;
+  font-size: 35px;
+}
+
+.add-item {
+  background: white;
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 10px;
+}
+
+.add-item form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+}
+
+.add-item input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-item button {
+  background: #5b3cc4;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  padding: 25px;
+  background: #f4f5fa;
+}
+
+.items {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.items table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.items th,
+.items td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.items th {
+  background: #5b3cc4;
+  color: white;
+}
+
+.sidebar li {
+  padding: 15px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar li:hover {
+  color: #a78bfa;
+  padding-left: 8px;
+}
+
+.items button {
+  padding: 8px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.items button:first-child {
+  background: #5b3cc4;
+  color: white;
+}
+
+.items button:last-child {
+  background: #e74c3c;
+  color: white;
+}
+
+.recent-items {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.recent-items h2 {
+  margin-bottom: 20px;
+}
+
+.recent-items table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-items th,
+.recent-items td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.low-stock-alert {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 10px;
+}
+
+.low-stock-alert h2 {
+  color: #856404;
+  margin-bottom: 15px;
+}
+
+.alert-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: white;
+  border-left: 5px solid orange;
+  border-radius: 5px;
+}
+
+.alert-item strong {
+  color: red;
+}
+
+
+/* Reports Page */
+
+.reports {
+  width: 100%;
+}
+
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.reports-header h2 {
+  margin-bottom: 8px;
+}
+
+.reports-header p {
+  color: #777;
+}
+
+/* Download Button */
+
+.download-btn {
+  background: #5b35b5;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #43258e;
+  transform: translateY(-2px);
+}
+
+.download-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Report Sections */
+
+.report-section {
+  background: white;
+  padding: 22px;
+  margin-top: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.report-section h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Low Stock Report */
+
+.low-stock-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px;
+  margin-bottom: 10px;
+  background: #fff3cd;
+  border-left: 4px solid orange;
+  border-radius: 5px;
+}
+
+.low-stock-row span:last-child {
+  color: #d35400;
+  font-weight: bold;
+}
+
+.success-message {
+  color: green;
+  padding: 10px;
+}
+
+/* Inventory Table */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.report-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-section th,
+.report-section td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.report-section th {
+  background: #f5f3fa;
+  color: #555;
+}
+
+.report-section tr:hover {
+  background: #faf9fd;
+}
+
+.empty-message {
+  padding: 20px;
+  text-align: center;
+  color: #888;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+
+  .reports .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .report-section {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reports .cards {
+    grid-template-columns: 1fr;
+  }
+}

@@ -37,7 +37,7 @@
 .dashboard {
   flex: 1;
   padding: 30px;
-  background-color: #f4f5fa;
+  background-color:red;
   min-height: 100vh;
 }
 .cards {
@@ -348,4 +348,378 @@
   .reports .cards {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* ===== MODERN LIGHT DASHBOARD ===== */
+
+.dashboard-page {
+  padding: 25px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  color: #172033;
+}
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.dashboard-heading h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.dashboard-heading p,
+.panel-heading p {
+  color: #8791a5;
+  margin: 0;
+  font-size: 14px;
+}
+
+.dashboard-date {
+  background: #eaf1ff;
+  color: #2563eb;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Statistic Cards */
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  border: 1px solid #edf0f5;
+  box-shadow: 0 3px 12px rgba(30, 50, 90, 0.04);
+  height: 100%;
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(30, 50, 90, 0.09);
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+
+.blue-icon {
+  color: #2563eb;
+  background: #eaf1ff;
+}
+
+.green-icon {
+  color: #16a36a;
+  background: #e6f8ef;
+}
+
+.orange-icon {
+  color: #e58a16;
+  background: #fff3df;
+}
+
+.purple-icon {
+  color: #8055d9;
+  background: #f1eaff;
+}
+
+.stat-card p {
+  color: #7d8799;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.stat-card h3 {
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.stat-note {
+  font-size: 12px;
+  color: #9aa3b2;
+}
+
+/* Dashboard Panels */
+
+.dashboard-panel {
+  background: #fff;
+  padding: 23px;
+  border-radius: 13px;
+  border: 1px solid #edf0f5;
+  box-shadow: 0 3px 12px rgba(30, 50, 90, 0.04);
+  height: 100%;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 23px;
+}
+
+.panel-heading h5 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* Category Overview */
+
+.category-row {
+  margin-bottom: 21px;
+}
+
+.category-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  font-size: 13px;
+}
+
+.category-info strong {
+  color: #475569;
+}
+
+.category-progress {
+  height: 9px;
+  background: #edf1f7;
+  border-radius: 20px;
+}
+
+.category-progress .progress-bar {
+  background: #3977ef;
+  border-radius: 20px;
+}
+
+/* Stock Summary */
+
+.stock-summary-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f2f6;
+  font-size: 14px;
+}
+
+.stock-summary-item:last-child {
+  border-bottom: none;
+}
+
+.stock-summary-item strong {
+  margin-left: auto;
+  font-size: 16px;
+}
+
+.stock-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.in-stock-dot {
+  background: #16a36a;
+}
+
+.low-stock-dot {
+  background: #f59e0b;
+}
+
+.out-stock-dot {
+  background: #ef4444;
+}
+
+/* Recent Items Table */
+
+.recent-panel {
+  margin-top: 4px;
+}
+
+.dashboard-table {
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+.dashboard-table thead th {
+  background: #f8faff;
+  color: #7c879a;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 15px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.dashboard-table tbody td {
+  padding: 16px 15px;
+  font-size: 13px;
+  color: #596579;
+}
+
+.dashboard-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.item-name {
+  color: #172033 !important;
+  font-weight: 600;
+}
+
+/* Status Badges */
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-in-stock {
+  color: #168653;
+  background: #e5f8ed;
+}
+
+.status-low-stock {
+  color: #b7791f;
+  background: #fff4dc;
+}
+
+.status-out-stock {
+  color: #dc3545;
+  background: #ffe8e8;
+}
+
+/* Low Stock Alerts */
+
+.alert-panel {
+  border-left: 4px solid #f59e0b;
+}
+
+.alert-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px;
+  margin-bottom: 9px;
+  border-radius: 8px;
+  background: #fffaf0;
+  font-size: 13px;
+}
+
+.alert-item strong {
+  color: #d97706;
+}
+
+.empty-message {
+  color: #8791a5;
+  font-size: 14px;
+  padding: 15px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 15px;
+  }
+
+  .dashboard-heading {
+    align-items: flex-start;
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .dashboard-heading h2 {
+    font-size: 23px;
+  }
+
+  .dashboard-panel {
+    padding: 16px;
+  }
+
+  .stat-card {
+    padding: 17px;
+  }
+}
+
+
+/* Modern Light Dashboard */
+
+.dashboard-modern {
+  background-color: #f5f7fb;
+  min-height: 100vh;
+}
+
+.stat-card {
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08) !important;
+}
+
+.stat-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  font-size: 25px;
+}
+
+.dashboard-modern .card {
+  border-radius: 14px;
+}
+
+.dashboard-modern .table th {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dashboard-modern .table td {
+  font-size: 14px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+@media (max-width: 576px) {
+  .dashboard-modern {
+    padding: 15px !important;
+  }
+}
+
+/* Inventory Analytics */
+
+.analytics-progress {
+  height: 10px;
+  border-radius: 20px;
+  background-color: #edf0f5;
+  overflow: hidden;
+}
+
+.analytics-progress .progress-bar {
+  border-radius: 20px;
+  transition: width 0.5s ease;
 }

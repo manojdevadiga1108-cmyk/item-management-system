@@ -5,13 +5,15 @@ function Items({ items, onDelete, onEdit }) {
   const [editingId, setEditingId] = useState(null);
   const [newPrice, setNewPrice] = useState("");
 
+  // Start editing
   function handleEdit(item) {
-    setEditingId(item.id);
+    setEditingId(item._id);
     setNewPrice(item.price);
   }
 
-  function handleSave(item) {
-    onEdit(item.id, newPrice);
+  // Save updated price
+  async function handleSave(item) {
+    await onEdit(item._id, newPrice);
     setEditingId(null);
   }
 
@@ -32,12 +34,12 @@ function Items({ items, onDelete, onEdit }) {
 
         <tbody>
           {items.map((item) => (
-            <tr key={item.id}>
+            <tr key={item._id}>
               <td>{item.name}</td>
               <td>{item.category}</td>
 
               <td>
-                {editingId === item.id ? (
+                {editingId === item._id ? (
                   <input
                     type="number"
                     value={newPrice}
@@ -51,7 +53,7 @@ function Items({ items, onDelete, onEdit }) {
               <td>{item.quantity}</td>
 
               <td>
-                {editingId === item.id ? (
+                {editingId === item._id ? (
                   <button onClick={() => handleSave(item)}>
                     Save
                   </button>
@@ -61,12 +63,18 @@ function Items({ items, onDelete, onEdit }) {
                   </button>
                 )}
 
-                <button onClick={() => onDelete(item.id)}>
+                <button onClick={() => onDelete(item._id)}>
                   Delete
                 </button>
               </td>
             </tr>
           ))}
+
+          {items.length === 0 && (
+            <tr>
+              <td colSpan="5">No items found.</td>
+            </tr>
+          )}
         </tbody>
       </table>
     </div>
